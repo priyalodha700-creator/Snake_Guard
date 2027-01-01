@@ -46,8 +46,8 @@ Snake_Guard/
 
 ## External Assets (Google Drive)
 
-- **Model Weights (`.pt`):** `PASTE_GOOGLE_DRIVE_WEIGHTS_LINK`
-- **Datasets / Samples:** `PASTE_GOOGLE_DRIVE_DATASET_LINK`
+- **Model Weights (`.pt`):** `https://drive.google.com/file/d/1FQTddbSdBinMO_b2W59x_jvVe1t3XQun/view?usp=sharing`
+- **Datasets / Samples:** `https://drive.google.com/file/d/1TosKYmh9Bk9hIUp_inDJ4w2Pu1CMhzvM/view?usp=sharing`
 
 ## Running & Testing
 
