@@ -1,0 +1,28 @@
+2026-12-26 09:18:00,470 INFO config: Device: cpu
+2026-12-26 09:18:00,471 INFO config: species_model: mil gaya
+2026-12-26 09:18:00,471 INFO config: gate_model: mil gaya
+2026-12-26 09:18:00,472 INFO config: detector_model: NAHI mila
+2026-12-26 09:23:18,018 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 09:24:23,456 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 09:29:14,825 INFO audio: rms=0.0027 high=0.97 flat=0.07
+2026-12-26 09:30:52,583 INFO audio: rms=0.3156 high=0.05 flat=0.22
+2026-12-26 09:31:07,619 INFO audio: rms=0.3951 high=0.05 flat=0.20
+2026-12-26 09:32:10,271 INFO audio: rms=0.3407 high=0.01 flat=0.32
+2026-12-26 09:38:22,042 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 09:41:24,087 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 09:41:38,609 ERROR cli: Photo nahi khuli: [Errno 2] No such file or directory: 'C:\\galat\\path.jpg'
+2026-12-26 09:42:29,451 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 09:46:47,006 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 14:45:46,477 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 14:58:55,011 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 15:11:24,348 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-26 15:14:49,005 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-27 09:43:06,976 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-27 09:48:59,751 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-28 09:31:40,509 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-28 09:45:13,230 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-28 17:08:48,783 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-29 15:01:00,695 INFO detector: Detector weights nahi hain, poori photo use hogi
+2026-12-31 13:45:53,571 INFO detector: Detector weights nahi hain, poori photo use hogi
+2027-01-01 11:13:23,549 INFO detector: Detector weights nahi hain, poori photo use hogi
+2027-01-01 11:15:03,304 INFO detector: Detector weights nahi hain, poori photo use hogi

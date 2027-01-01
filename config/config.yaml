@@ -1,0 +1,20 @@
+device: cpu            # cpu ya cuda
+paths:
+  species_model: models/species_baseline.pt
+  gate_model: models/gate.pt
+  detector_model: models/snake_yolo.pt   # abhi nahi hai, optional
+  log_file: logs/app.log
+thresholds:
+  gate_no_snake: 0.2      # isse kam ho tabhi "saanp nahi"
+  min_confidence: 0.6
+  top3_danger: 0.15
+  min_sharpness: 93
+  min_brightness: 52
+  low_confidence: 0.9
+  low_max_venom: 0.05
+audio:
+  enabled: false
+  sample_rate: 16000
+  min_rms: 0.01
+  min_high_ratio: 0.5
+  min_flatness: 0.3
